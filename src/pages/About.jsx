@@ -11,6 +11,7 @@ import {
   Clock
 } from "lucide-react";
 import { personalInfo } from "../data/portfolioData";
+import Seo from "../components/Seo";
 
 export default function About() {
   const steps = [
@@ -38,6 +39,11 @@ export default function About() {
 
   return (
     <div className="pt-24 sm:pt-28 pb-16 sm:pb-20 w-full overflow-x-hidden">
+      <Seo
+        title="About Abaan Mubeen | React & MERN Developer"
+        description="Learn about Abaan Mubeen, a Pakistan-based freelance React and MERN stack developer building responsive web applications for clients worldwide."
+        path="/about"
+      />
       <div className="max-w-7xl 2xl:max-w-[1600px] 3xl:max-w-[2400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Page Header */}

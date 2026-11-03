@@ -9,6 +9,7 @@ import {
   ExternalLink
 } from "lucide-react";
 import { skillsData, personalInfo } from "../data/portfolioData";
+import Seo from "../components/Seo";
 
 export default function Skills() {
   const [activeCategory, setActiveCategory] = useState("all");
@@ -34,6 +35,11 @@ export default function Skills() {
 
   return (
     <div className="pt-24 sm:pt-28 pb-16 sm:pb-20 w-full overflow-x-hidden">
+      <Seo
+        title="React, MERN & Web Development Skills | Abaan Mubeen"
+        description="Explore Abaan Mubeen's web development skills across React, Next.js, JavaScript, Node.js, Express, MongoDB, APIs, and responsive design."
+        path="/skills"
+      />
       <div className="max-w-7xl 2xl:max-w-[1600px] 3xl:max-w-[2400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}

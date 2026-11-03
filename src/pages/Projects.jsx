@@ -7,6 +7,7 @@ import {
 import { projectsData, personalInfo } from "../data/portfolioData";
 import ProjectModal from "../components/ProjectModal";
 import { Link } from "react-router-dom";
+import Seo from "../components/Seo";
 
 function GithubIcon({ className = "w-4 h-4" }) {
   return (
@@ -41,6 +42,11 @@ export default function Projects() {
 
   return (
     <div className="pt-24 sm:pt-28 pb-16 sm:pb-20 w-full overflow-x-hidden">
+      <Seo
+        title="Web Development Projects | React & MERN Portfolio"
+        description="Browse Abaan Mubeen's web development portfolio featuring React interfaces, full-stack MERN applications, and responsive websites."
+        path="/projects"
+      />
       <div className="max-w-7xl 2xl:max-w-[1600px] 3xl:max-w-[2400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}

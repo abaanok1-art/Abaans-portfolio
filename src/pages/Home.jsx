@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { personalInfo, projectsData, skillsData, testimonials } from "../data/portfolioData";
 import ProjectModal from "../components/ProjectModal";
+import Seo from "../components/Seo";
 
 export default function Home() {
   const [selectedProject, setSelectedProject] = useState(null);
@@ -22,6 +23,12 @@ export default function Home() {
 
   return (
     <div className="pt-20 sm:pt-24 lg:pt-28 pb-16 overflow-x-hidden w-full">
+      <Seo
+        title="Abaan Mubeen | React & MERN Stack Web Developer"
+        description="Looking for a React developer or MERN stack web developer? Explore Abaan Mubeen's responsive web projects, full-stack apps, and freelance services from Pakistan."
+        path="/"
+        isHome
+      />
       {/* Background radial gradients */}
       <div className="absolute top-10 left-1/2 -translate-x-1/2 w-[350px] sm:w-[600px] 2xl:w-[900px] h-[300px] sm:h-[450px] bg-indigo-600/15 rounded-full blur-3xl pointer-events-none -z-10" />
       <div className="absolute top-96 right-4 sm:right-10 w-[250px] sm:w-[400px] 2xl:w-[600px] h-[250px] sm:h-[350px] bg-emerald-500/10 rounded-full blur-3xl pointer-events-none -z-10" />
@@ -46,7 +53,7 @@ export default function Home() {
               </span>
               <br />
               <span className="text-xl sm:text-3xl lg:text-3xl xl:text-4xl 2xl:text-5xl text-slate-300 font-semibold mt-2 block">
-                Full Stack MERN Web Developer
+                React & Full Stack MERN Web Developer
               </span>
             </h1>
 

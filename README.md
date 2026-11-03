@@ -91,3 +91,10 @@ npm run build
 ```bash
 npm run preview
 ```
+
+## 🔎 SEO
+
+- The site uses page-specific titles, descriptions, canonical URLs, social preview metadata, and Person/WebPage structured data.
+- The sitemap is available at `https://abaans-portfolio.vercel.app/sitemap.xml`; crawler rules are at `https://abaans-portfolio.vercel.app/robots.txt`.
+- After deploying, verify the site in [Google Search Console](https://search.google.com/search-console/) and submit `sitemap.xml`. Inspect the homepage and each public route for indexing issues.
+- Search visibility and ranking depend on many factors and cannot be guaranteed by metadata alone. Keep portfolio details accurate, publish useful project case studies, earn relevant links, and monitor Search Console over time.

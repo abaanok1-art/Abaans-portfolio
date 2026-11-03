@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import confetti from "canvas-confetti";
 import { personalInfo, faqData } from "../data/portfolioData";
+import Seo from "../components/Seo";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -111,6 +112,11 @@ export default function Contact() {
 
   return (
     <div className="pt-28 pb-20">
+      <Seo
+        title="Hire Abaan Mubeen | React & MERN Web Developer"
+        description="Contact Abaan Mubeen about hiring a React developer or MERN stack web developer for your website, web application, or freelance project."
+        path="/contact"
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
@@ -449,4 +455,3 @@ export default function Contact() {
     </div>
   );
 }
-

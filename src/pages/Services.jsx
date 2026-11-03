@@ -14,10 +14,16 @@ import {
   Globe
 } from "lucide-react";
 import { servicesData, personalInfo, faqData } from "../data/portfolioData";
+import Seo from "../components/Seo";
 
 export default function Services() {
   return (
     <div className="pt-20 sm:pt-24 pb-14 sm:pb-20 w-full overflow-x-hidden">
+      <Seo
+        title="React & MERN Web Development Services | Abaan Mubeen"
+        description="View React, MERN stack, and responsive web development services from Abaan Mubeen, including project packages, pricing, and ways to get in touch."
+        path="/services"
+      />
       <div className="max-w-7xl 2xl:max-w-[1600px] 3xl:max-w-[2400px] mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header - Compact & Balanced */}
