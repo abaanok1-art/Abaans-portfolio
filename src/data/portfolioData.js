@@ -15,7 +15,6 @@ export const personalInfo = {
   whatsappUrl: "https://wa.me/923340004884?text=Hi%20Abaan,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!",
   githubUrl: "https://github.com",
   linkedinUrl: "https://linkedin.com",
-  avatarUrl: "/profile.jpg",
   bio: "I am a passionate 32-year-old Full Stack Web Developer specializing in React, Next.js, Node.js, Express, and MongoDB. Driven by a relentless curiosity and self-taught mastery, I build high-performance, mobile-first, and highly engaging digital products. Whether you need a high-converting landing page, an interactive dashboard, or an end-to-end full-stack web application, I deliver clean code, bulletproof responsiveness, and timely communication.",
   stats: [
     { label: "Completed Projects", value: "35+" },

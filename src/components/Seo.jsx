@@ -1,12 +1,9 @@
 const siteUrl = "https://abaans-portfolio.vercel.app";
 const personName = "Abaan Mubeen";
-const profileImage = `${siteUrl}/profile.jpg`;
-
 const personSchema = {
   "@type": "Person",
   name: personName,
   url: siteUrl,
-  image: profileImage,
   jobTitle: "Full Stack MERN and React Developer",
   description:
     "Full Stack Web Developer based in Pakistan, building React interfaces and MERN stack web applications for clients worldwide.",
@@ -65,13 +62,10 @@ export default function Seo({ title, description, path, isHome = false }) {
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={canonicalUrl} />
-      <meta property="og:image" content={profileImage} />
-      <meta property="og:image:alt" content={`${personName}, web developer`} />
       <meta property="og:locale" content="en_US" />
-      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:card" content="summary" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
-      <meta name="twitter:image" content={profileImage} />
       <script type="application/ld+json">
         {JSON.stringify(structuredData)}
       </script>

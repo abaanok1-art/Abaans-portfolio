@@ -53,14 +53,6 @@ export default function Navbar() {
         <div className="max-w-7xl 2xl:max-w-[1600px] 3xl:max-w-[2400px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           {/* Brand Logo */}
           <Link to="/" className="flex items-center gap-2.5 sm:gap-3 group shrink-0">
-            <div className="relative">
-              <img
-                src={personalInfo.avatarUrl}
-                alt={personalInfo.name}
-                className="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover border-2 border-indigo-500 shadow-md shadow-indigo-500/20 group-hover:scale-105 transition-transform"
-              />
-              <span className="absolute bottom-0 right-0 w-2.5 h-2.5 sm:w-3 sm:h-3 bg-emerald-500 border-2 border-slate-950 rounded-full animate-pulse" />
-            </div>
             <div>
               <span className="font-bold text-base sm:text-lg tracking-tight text-white flex items-center gap-1.5 group-hover:text-indigo-400 transition-colors">
                 {personalInfo.name}

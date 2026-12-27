@@ -22,16 +22,9 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 mb-10 sm:mb-12">
           {/* Brand info */}
           <div className="space-y-4">
-            <div className="flex items-center gap-3">
-              <img
-                src={personalInfo.avatarUrl}
-                alt={personalInfo.name}
-                className="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover border-2 border-indigo-500 shadow-md"
-              />
-              <div>
-                <h3 className="text-white font-bold text-base sm:text-lg">{personalInfo.name}</h3>
-                <p className="text-xs text-indigo-400 font-medium">Full Stack MERN Developer</p>
-              </div>
+            <div>
+              <h3 className="text-white font-bold text-base sm:text-lg">{personalInfo.name}</h3>
+              <p className="text-xs text-indigo-400 font-medium">Full Stack MERN Developer</p>
             </div>
             <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
               Passionate 32-year-old web developer crafting responsive, high-performance web applications and landing pages that drive business growth.

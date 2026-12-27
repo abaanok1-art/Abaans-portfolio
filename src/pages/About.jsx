@@ -61,23 +61,8 @@ export default function About() {
 
         {/* Profile Story Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16 sm:mb-20">
-          {/* Left Column: Image & Quick Stats */}
+          {/* Left Column: Quick Stats */}
           <div className="lg:col-span-5 space-y-6 w-full">
-            <div className="relative group max-w-md mx-auto lg:max-w-none">
-              <div className="absolute -inset-1 bg-gradient-to-r from-indigo-500 to-emerald-500 rounded-3xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
-              <div className="relative rounded-3xl overflow-hidden bg-slate-900 border border-slate-800 shadow-2xl">
-                <img
-                  src={personalInfo.avatarUrl}
-                  alt={personalInfo.name}
-                  className="w-full h-auto object-cover max-h-[460px] 2xl:max-h-[580px] mx-auto"
-                />
-                <div className="p-5 sm:p-6 bg-slate-950/90 border-t border-slate-800">
-                  <h3 className="text-lg sm:text-xl font-bold text-white">{personalInfo.name}</h3>
-                  <p className="text-xs sm:text-sm text-indigo-400 font-medium">{personalInfo.title}</p>
-                </div>
-              </div>
-            </div>
-
             {/* Quick Personal Attributes Card */}
             <div className="p-5 sm:p-6 rounded-2xl bg-slate-900/70 border border-slate-800 space-y-3 text-xs sm:text-sm 2xl:text-base max-w-md mx-auto lg:max-w-none">
               <div className="flex items-center justify-between py-2 border-b border-slate-800">

@@ -38,7 +38,7 @@ export default function Home() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 2xl:gap-14 items-center">
           
           {/* Left Hero Content */}
-          <div className="lg:col-span-7 space-y-5 sm:space-y-6 text-center lg:text-left">
+          <div className="lg:col-span-12 space-y-5 sm:space-y-6 text-center max-w-4xl mx-auto">
             {/* Status Pill */}
             <div className="inline-flex items-center gap-2 px-3 sm:px-3.5 py-1.5 rounded-full bg-slate-900/90 border border-indigo-500/30 text-indigo-300 text-xs sm:text-sm font-medium shadow-sm">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -63,7 +63,7 @@ export default function Home() {
             </p>
 
             {/* Quick Badges */}
-            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2 pt-1">
+            <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
               <span className="px-2.5 sm:px-3 py-1 rounded-lg text-xs 2xl:text-sm font-semibold bg-slate-900 border border-slate-800 text-slate-300 flex items-center gap-1.5">
                 <Smartphone className="w-3.5 h-3.5 text-indigo-400" />
                 Responsive on All Screens
@@ -79,7 +79,7 @@ export default function Home() {
             </div>
 
             {/* CTAs */}
-            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-3 sm:pt-4">
+            <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 pt-3 sm:pt-4">
               <a
                 href={personalInfo.fiverrGigUrl}
                 target="_blank"
@@ -107,7 +107,7 @@ export default function Home() {
             </div>
 
             {/* Direct quick contact links */}
-            <div className="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-5 text-xs 2xl:text-sm text-slate-400">
+            <div className="pt-2 flex flex-wrap items-center justify-center gap-3 sm:gap-5 text-xs 2xl:text-sm text-slate-400">
               <a
                 href={`mailto:${personalInfo.email}`}
                 className="hover:text-indigo-400 flex items-center gap-1.5 transition-colors break-all"
@@ -128,52 +128,6 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Right Hero Image Card */}
-          <div className="lg:col-span-5 flex justify-center w-full">
-            <div className="relative max-w-full">
-              {/* Outer glowing halo ring */}
-              <div className="absolute -inset-2 sm:-inset-4 bg-gradient-to-tr from-indigo-500 via-purple-500 to-emerald-500 rounded-full blur-xl opacity-40 animate-pulse-slow pointer-events-none" />
-              
-              {/* Profile Image container */}
-              <div className="relative w-56 h-56 xs:w-64 xs:h-64 sm:w-80 sm:h-80 lg:w-84 lg:h-84 2xl:w-[420px] 2xl:h-[420px] rounded-full p-2 sm:p-2.5 bg-gradient-to-tr from-indigo-500 via-slate-800 to-emerald-400 shadow-2xl">
-                <div className="w-full h-full rounded-full overflow-hidden bg-slate-900 border-4 border-slate-950">
-                  <img
-                    src={personalInfo.avatarUrl}
-                    alt={personalInfo.name}
-                    className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500"
-                  />
-                </div>
-              </div>
-
-              {/* Floating tech badge 1: React */}
-              <div className="absolute -top-1 -left-2 sm:-left-4 2xl:-left-6 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-2xl bg-slate-900/95 border border-indigo-500/40 backdrop-blur-md shadow-xl flex items-center gap-2 transform -rotate-3 sm:-rotate-6 hover:rotate-0 transition-transform">
-                <div className="w-5 h-5 sm:w-6 sm:h-6 rounded-lg bg-indigo-500/20 flex items-center justify-center text-indigo-400">
-                  <Code2 className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-                </div>
-                <div>
-                  <span className="block text-[11px] sm:text-xs font-bold text-white">React.js</span>
-                  <span className="block text-[9px] sm:text-[10px] text-slate-400">Frontend UI</span>
-                </div>
-              </div>
-
-              {/* Floating tech badge 2: MERN */}
-              <div className="absolute -bottom-2 -right-2 sm:-right-4 2xl:-right-6 px-3 py-1.5 sm:px-4 sm:py-2 rounded-2xl bg-slate-900/95 border border-emerald-500/40 backdrop-blur-md shadow-xl flex items-center gap-2 transform rotate-3 sm:rotate-6 hover:rotate-0 transition-transform">
-                <div className="w-5 h-5 sm:w-6 sm:h-6 rounded-lg bg-emerald-500/20 flex items-center justify-center text-emerald-400">
-                  <Layers className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-                </div>
-                <div>
-                  <span className="block text-[11px] sm:text-xs font-bold text-white">Full Stack MERN</span>
-                  <span className="block text-[9px] sm:text-[10px] text-emerald-400 font-medium">Node • Mongo • Express</span>
-                </div>
-              </div>
-
-              {/* Floating experience badge */}
-              <div className="absolute top-1/2 -right-3 sm:-right-8 2xl:-right-12 -translate-y-1/2 px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-xl bg-slate-950/90 border border-slate-700/80 backdrop-blur-sm shadow-lg flex items-center gap-1.5 text-[10px] sm:text-xs text-slate-200">
-                <span className="text-amber-400 font-bold">★ 100%</span>
-                <span>Responsive</span>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
 
